@@ -20,7 +20,7 @@ kullanılmıştır.
 
 ## 🎥 Uygulama Görünümü (GIF)
 
-![Flight Tracker Demo](/plane.gif)
+![Flight Tracker Demo](./public/plane.gif)
 
 ---
 
